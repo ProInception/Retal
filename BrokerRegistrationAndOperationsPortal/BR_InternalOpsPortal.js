@@ -116,6 +116,18 @@ $(document).ready(function () {
                     var translationIcon = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="sidebar-icon" style="width: 16px; height: 16px; margin-right: 12px; vertical-align: middle;"><path d="m5 8 6 6"></path><path d="m4 14 6-6 2-3"></path><path d="M2 5h12"></path><path d="M7 2h1"></path><path d="m22 22-5-10-5 10"></path><path d="M14 18h6"></path></svg>`;
                     $translationTab.find('.tab-text').prepend(translationIcon);
             }
+            // Countries Tab (Globe Icon)
+            var $countriesTab = getTabLiByText("Countries");
+            if ($countriesTab) {
+                    var countriesIcon = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="sidebar-icon" style="width: 16px; height: 16px; margin-right: 12px; vertical-align: middle;"><circle cx="12" cy="12" r="10"></circle><path d="M2 12h20"></path><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>`;
+                    $countriesTab.find('.tab-text').prepend(countriesIcon);
+            }
+            // Cities Tab (City Icon)
+            var $citiesTab = getTabLiByText("Cities");
+            if ($citiesTab) {
+                    var citiesIcon = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="sidebar-icon" style="width: 16px; height: 16px; margin-right: 12px; vertical-align: middle;"><path d="M3 21h18"></path><path d="M5 21V7l8-4v18"></path><path d="M19 21V11l-6-4"></path><path d="M9 9v.01"></path><path d="M9 12v.01"></path><path d="M9 15v.01"></path><path d="M9 18v.01"></path><path d="M16 14v.01"></path><path d="M16 17v.01"></path><path d="M16 20v.01"></path></svg>`;
+                    $citiesTab.find('.tab-text').prepend(citiesIcon);
+            }
         }
     }
 
