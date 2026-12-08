@@ -108,7 +108,17 @@ function initializeRetalGlobalLayout() {
             (currentUrl.indexOf("customerdetailsrega") !== -1) ||
             (currentUrl.indexOf("brokercustomerdetails") !== -1)) {
             activeButtonName = "My custm btn";
-        }
+        } else if (currentUrl.indexOf("commissionengine.brokerprofile.form") !== -1) {
+          activeButtonName = "My Profile Button";
+         } else if (currentUrl.indexOf("commissionengine.myagreement.form") !== -1) {
+             activeButtonName = "My Agreement Button";
+         } else if (currentUrl.indexOf("commissionengine.brokerreferral.form") !== -1) {
+             activeButtonName = "Refer a Broker Button";
+         } else if (currentUrl.indexOf("commissionengine.myreferrals.form") !== -1) {
+             activeButtonName = "My Broker Referrals Button";
+         } else if (currentUrl.indexOf("commissionengine.commissionrate.form") !== -1) {
+             activeButtonName = "Commissions Button";
+         }
 
         $buttons.removeClass('active-nav');
         if (activeButtonName) {
