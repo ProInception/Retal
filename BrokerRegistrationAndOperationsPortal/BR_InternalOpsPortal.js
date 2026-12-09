@@ -128,6 +128,19 @@ $(document).ready(function () {
                     var citiesIcon = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="sidebar-icon" style="width: 16px; height: 16px; margin-right: 12px; vertical-align: middle;"><path d="M3 21h18"></path><path d="M5 21V7l8-4v18"></path><path d="M19 21V11l-6-4"></path><path d="M9 9v.01"></path><path d="M9 12v.01"></path><path d="M9 15v.01"></path><path d="M9 18v.01"></path><path d="M16 14v.01"></path><path d="M16 17v.01"></path><path d="M16 20v.01"></path></svg>`;
                     $citiesTab.find('.tab-text').prepend(citiesIcon);
             }
+            // Manage Commission Rate Tab (Percent/Rate Icon)
+            var $commissionRateTab = getTabLiByText("Manage Commission Rate");
+            if ($commissionRateTab) {
+                var commissionRateIcon = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="sidebar-icon" style="width: 16px; height: 16px; margin-right: 12px;"><line x1="19" y1="5" x2="5" y2="19"></line><circle cx="6.5" cy="6.5" r="2.5"></circle><circle cx="17.5" cy="17.5" r="2.5"></circle></svg>`;
+                $commissionRateTab.find('.tab-text').prepend(commissionRateIcon);
+            }
+
+            // Sub Users Tab (Users Group Icon)
+            var $subUsersTab = getTabLiByText("Sub Users");
+            if ($subUsersTab) {
+                var subUsersIcon = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="sidebar-icon" style="width: 16px; height: 16px; margin-right: 12px;"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>`;
+                $subUsersTab.find('.tab-text').prepend(subUsersIcon);
+            }
         }
     }
 
