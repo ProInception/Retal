@@ -114,7 +114,7 @@ function initializeRetalGlobalLayout() {
              activeButtonName = "My Agreement Button";
          } else if (currentUrl.indexOf("commissionengine.brokerreferral.form") !== -1) {
              activeButtonName = "Refer a Broker Button";
-         } else if (currentUrl.indexOf("commissionengine.myreferrals.form") !== -1  )  {
+         } else if (currentUrl.indexOf("commissionengine.myreferrals.form") !== -1 || currentUrl.indexOf("commissionengine.referraldetails.form") !== -1 )  {
              activeButtonName = "My Broker Referrals Button";
          } else if (currentUrl.indexOf("commissionengine.commissiondashboard.form") !== -1) {
              activeButtonName = "Commissions Button";
