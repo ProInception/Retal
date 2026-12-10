@@ -1236,7 +1236,7 @@ div[name="asideNavigationMenu"] li.node[data-level="1"]>.content .PART-header-cl
     background: var(--color-primary) !important;
     padding: 0.5rem 2rem !important;
     font-weight: 400 !important;
-    border-radius: 2rem !important;
+    border-radius: 0rem !important;
     border: 3px solid white !important;
 }
 
