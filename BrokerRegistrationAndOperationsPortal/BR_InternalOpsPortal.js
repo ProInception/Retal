@@ -141,6 +141,19 @@ $(document).ready(function () {
                 var subUsersIcon = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="sidebar-icon" style="width: 16px; height: 16px; margin-right: 12px;"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>`;
                 $subUsersTab.find('.tab-text').prepend(subUsersIcon);
             }
+            // Registration approval tab icon
+            var $regApprovalsTab = getTabLiByText("Registration Approvals");
+            if ($regApprovalsTab) {
+                var regApprovalsIcon = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="sidebar-icon" style="width: 16px; height: 16px; margin-right: 12px;"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="8.5" cy="7" r="4"></circle><polyline points="17 11 19 13 23 9"></polyline></svg>`;
+                $regApprovalsTab.find('.tab-text').prepend(regApprovalsIcon);
+            }
+
+            // Commision Approval tab icon
+            var $commApprovalsTab = getTabLiByText("Commission Approvals");
+            if ($commApprovalsTab) {
+                var commApprovalsIcon = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="sidebar-icon" style="width: 16px; height: 16px; margin-right: 12px;"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><polyline points="9 15 11 17 15 13"></polyline></svg>`;
+                $commApprovalsTab.find('.tab-text').prepend(commApprovalsIcon);
+            }
         }
     }
 
