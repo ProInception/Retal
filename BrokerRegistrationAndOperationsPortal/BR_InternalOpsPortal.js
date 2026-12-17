@@ -148,8 +148,8 @@ $(document).ready(function () {
                 $regApprovalsTab.find('.tab-text').prepend(regApprovalsIcon);
             }
 
-            // Commision Approval tab icon
-            var $commApprovalsTab = getTabLiByText("Commission Approvals");
+            // Payment (Commision) Approval tab icon
+            var $commApprovalsTab = getTabLiByText("Payment Approvals");
             if ($commApprovalsTab) {
                 var commApprovalsIcon = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="sidebar-icon" style="width: 16px; height: 16px; margin-right: 12px;"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><polyline points="9 15 11 17 15 13"></polyline></svg>`;
                 $commApprovalsTab.find('.tab-text').prepend(commApprovalsIcon);
