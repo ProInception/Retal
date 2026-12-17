@@ -140,7 +140,8 @@ body,
 }
 
 .theme-entry span[name*="company" i],
-.theme-entry span[name="profile_name_dlb"] {
+.theme-entry span[name="profile_name_dlb"],
+.theme-entry span[name="sub_user_name_Dlb"] {
     font-size: 14px !important;
     font-weight: 700 !important;
     color: #1a1a1a !important;
