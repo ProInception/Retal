@@ -1380,3 +1380,15 @@ body, .theme-entry, .runtime-content, .runtime-view, .panel, .panel-body, .panel
 .theme-entry span[name="Header Container"] {
     padding: 7px 15px !important;
 }
+
+/* This code contains the code to make the second worklist(Payment approval worklist) consistent */
+.theme-entry .runtime-form .tab-box .tab-box-body .worklistToolbarHeaderTextWrapper {
+    padding: 16px 22px !important;
+}
+
+.theme-entry .runtime-form .tab-box .tab-box-body .headerTxt {
+    color: #35261e !important;
+    font-size: 17px !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.1px !important;
+}
