@@ -3637,3 +3637,14 @@ Converting textbox to the normal text
     margin-top: -35px !important;
 }
 /* ===== END CustomerLeadDetails.css ===== */
+
+/* this code contains the logic for the keeping all the things in the right alligned for the subuser login */
+.theme-entry [name="All_Name_Cell"]:has([name="sub_user_name_Dlb"]:not(.hidden):not([style*="display: none"]):not([style*="display:none"])) {
+  text-align: right !important;
+  flex-direction: column !important;
+  align-items: flex-end !important;
+  justify-items: end !important;
+}
+.theme-entry [name="All_Name_Cell"]:has([name="sub_user_name_Dlb"]:not(.hidden):not([style*="display: none"]):not([style*="display:none"])) > .SourceCode-Forms-Controls-Web-DataLabel:not(.hidden) {
+  text-align: right !important;
+}
